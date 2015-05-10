@@ -2,7 +2,7 @@
 
 ## Adding dependency
 
-First you need to get the ORM as dependency into your project. The preffered way is to use a composer.json file and add it to "require" section:
+First you need to get the ORM as dependency into your project. The preferred way is to use a composer.json file and add it to "require" section:
 
 ```javascript
 {
