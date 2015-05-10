@@ -33,7 +33,7 @@ Orm::configure(array(
 
 And the MySQL configuration parameters:
 
-```
+```php
 Orm::configure(array(
   'type'     => 'mysql',
   'host'     => 'localhost',
