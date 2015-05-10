@@ -43,4 +43,4 @@ Orm::configure(array(
 ));
 ```
 
-Now your project is ready to use the Orm. You can read on [[use entities|Use-entities]] to get knowledge about the usage of orm functionality.
+Now your project is ready to use the Orm. You can read on [[use entities|2---Use-entities]] to get knowledge about the usage of orm functionality.
