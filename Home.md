@@ -2,4 +2,4 @@ Welcome to the caribu-orm wiki!
 
 TOC
 
-* [Getting started]
+* [[Getting started|getting-started]]
