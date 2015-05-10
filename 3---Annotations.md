@@ -35,4 +35,4 @@ class Book
 
 Caribu analyzes the doc comments scope of classes and properties to modify standard behaviour about naming. So you can provide a clean code web-app which uses the old database design. All parties are happy. :-)
 
-So let's go on to [[further annotation features|Entity-relations]]
+So let's go on to [[further annotation features|4---Entity-relations]]
