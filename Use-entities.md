@@ -36,6 +36,7 @@ class Book extends \Nkey\Caribu\Model\AbstractModel
   public function setName($name)
   {
     $this->name = $name;
+    return $this;
   }
 
   public function getSummary()
@@ -46,6 +47,7 @@ class Book extends \Nkey\Caribu\Model\AbstractModel
   public function setSummary($summary)
   {
     $this->summary = $summary;
+    return $this;
   }
 }
 ```
