@@ -4,7 +4,7 @@ Annotations are an elegant way to remove programatic or file-based configuration
 
 First some basic annotations to modify default behaviour.
 
-Let's assume, you have that Book class from [[entities|Use-entities]]. But you must not design a new database layout, because there exists already some book library master database. This database was designed by another person, which wrote the original book library software. You have the order to write a web-based application to replace the current one. The names of tables and columns follows non-standard design patterns, which you want to correct. But you are not allowed to change them in database because the current software must be functional during test-phase.
+Let's assume, you have that Book class from [[entities|2-Use-entities]]. But you must not design a new database layout, because there exists already some book library master database. This database was designed by another person, which wrote the original book library software. You have the order to write a web-based application to replace the current one. The names of tables and columns follows non-standard design patterns, which you want to correct. But you are not allowed to change them in database because the current software must be functional during test-phase.
 
 You can name your properties and class names following standard-rules and annotate them to use the existing names in database. Here a small example:
 
