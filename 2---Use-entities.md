@@ -62,4 +62,4 @@ $book->setSummary('From wikipedia: A Brief History of Time: From the Big Bang to
 $book->persist();
 ```
 
-That's all folks! (No, just kidding) Read more about [[annotations|Annotations]].
+That's all folks! (No, just kidding) Read more about [[annotations|3---Annotations]].
