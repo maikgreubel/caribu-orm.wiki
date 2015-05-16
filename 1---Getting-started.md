@@ -12,11 +12,39 @@ First you need to get the ORM as dependency into your project. The preferred way
 }
 ```
 
+## Directory structure
+We recommend such directory structure for your project
+
+```text
+project
+   |
+   ---- application/
+   |
+   ---- composer.json
+   |
+   ---- public/
+           |
+           ---- css
+           |
+           ---- .htaccess
+           |
+           ---- images
+           |
+           ---- index.php
+```
+
+Then you configure you http server to use the absolute path to public directory as document root.
+
 ## Configuration of runtime parameters
 
 Caribu needs to be configured with a small amount of parameters. You have to provide the type of database and depending on type various additional parameters. Here is a list of examples how to configure it to use Sqlite or MySQL:
 
 ```php
+/** index.php **/
+
+// The path to vendor directory varies upon your directory structure.
+require '../vendor/autoload.php';
+
 // To configure the orm for Sqlite in-memory usage:
 
 Orm::configure(array(
