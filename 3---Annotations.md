@@ -12,7 +12,7 @@ You can name your properties and class names following standard-rules and annota
 /**
  * @table library_books
  */
-class Book
+class Book extends AbstractModel
 {
   /**
    * @column pk_books;
