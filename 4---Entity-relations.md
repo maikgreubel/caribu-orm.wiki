@@ -2,7 +2,7 @@ In many application exists entities, which have relations to other entities. Let
 
 ```sql
 CREATE TABLE authors (id INTEGER PRIMARY KEY, name TEXT);
-CREATE TABLE books (id INTEGER PRIMARY KEY, name TEXT, summary TEXT, authorid INTEGER, FOREIGN KEY(authorid) REFERENCES authors(id);
+CREATE TABLE books (id INTEGER PRIMARY KEY, name TEXT, summary TEXT, authorid INTEGER, FOREIGN KEY(authorid) REFERENCES authors(id));
 ```
 
 Then we have two entity classes which have relations:
