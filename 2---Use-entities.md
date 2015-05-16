@@ -9,6 +9,8 @@ CREATE TABLE book (id INTEGER PRIMARY KEY, name VARCHAR(250), summary TEXT);
 For every column you add a class property named identically to column name and provide a getter as well as setter function in camel-case pattern.
 
 ```php
+/*** application/Book.php ***/
+
 class Book extends \Nkey\Caribu\Model\AbstractModel
 {
   private $id;
@@ -55,6 +57,10 @@ class Book extends \Nkey\Caribu\Model\AbstractModel
 Now you are ready to add new books by creating a instance of Book and persist them into database:
 
 ```php
+/*** index.php ***/
+
+/** ... here orm runtime configuration **/
+
 $book = new Book();
 $book->setName('A brief history of time');
 $book->setSummary('From wikipedia: A Brief History of Time: From the Big Bang to Black Holes is a 1988 popular-science book by British physicist Stephen Hawking.[1] It became a bestseller and sold more than 10 million copies in 20 years.[2] It was also on the London Sunday Times bestseller list for more than four years and was translated into 35 languages by 2001.[3]');
